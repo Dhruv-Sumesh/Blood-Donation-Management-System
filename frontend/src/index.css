@@ -1,18 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  /* Colors */
+  --bg-dark: #1F1F1F;
+  --bg-sidebar: #1A1A1A;
+  --bg-main: #FFFDF8; /* Off-white matching screenshot */
+  --bg-card: #FFFFFF;
+  --brand-red: #C63E33;
+  --brand-red-hover: #AB3229;
+  
+  --text-dark: #1F1F1F;
+  --text-muted: #666666;
+  --text-light: #FFFFFF;
+  
+  --border-color: #EAEAEA;
+  
+  /* Status Colors */
+  --status-green: #34D399; /* Example */
+  --status-green-bg: #D1FAE5;
+  --status-orange: #FBBF24;
+  --status-orange-bg: #FEF3C7;
+  --status-blue: #60A5FA;
+  --status-blue-bg: #DBEAFE;
+  
+  /* Fonts */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: var(--font-body);
 }
-
 
 html, body {
     height: 100%;
-    overflow: hidden; 
-    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: var(--bg-main);
+    color: var(--text-dark);
 }
-
 
 #root {
     height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-body);
 }

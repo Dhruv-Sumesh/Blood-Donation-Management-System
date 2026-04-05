@@ -1,25 +1,23 @@
 import Sidebar from "../../components/Sidebar";
-import Navbar from "../../components/Navbar"
+import Navbar from "../../components/Navbar";
 import { Outlet } from "react-router-dom";
+import "./DashboardLayout.css";
 
 function DashboardLayout() {
   return (
-    <div style={{ display: "flex", height: "100vh" }}>
-      
+    <div className="dashboard-layout">
       {/* Sidebar */}
       <Sidebar />
 
       {/* Main Content */}
-      <div style={{ flex: 1 }}>
-        
+      <div className="main-content">
         {/* Navbar */}
         <Navbar />
 
         {/* Page Content */}
-        <div style={{ padding: "20px" }}>
+        <div className="page-content">
           <Outlet />
         </div>
-
       </div>
     </div>
   );

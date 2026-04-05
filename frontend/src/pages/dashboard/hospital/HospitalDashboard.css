@@ -1,0 +1,236 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.alert-banner {
+  background-color: #EBF4FA;
+  color: #33597D;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #3B82F6;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.alert-banner strong {
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.stat-card {
+  background-color: var(--bg-card);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-top: 4px solid;
+}
+
+.stat-card:nth-child(1) { border-top-color: var(--brand-red); }
+.stat-card:nth-child(2) { border-top-color: var(--status-orange); }
+.stat-card:nth-child(3) { border-top-color: var(--status-green); }
+.stat-card:nth-child(4) { border-top-color: var(--status-blue); }
+
+.stat-icon {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.dashboard-content-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 24px;
+}
+
+.card-section {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  color: var(--text-dark);
+}
+
+.action-btn {
+  background-color: var(--brand-red);
+  color: white;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-btn-secondary {
+  background-color: var(--status-green);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-btn-secondary:hover {
+  background-color: #059669;
+}
+
+/* Tables */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 12px 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #888;
+  font-weight: 600;
+}
+
+.data-table td {
+  padding: 16px 8px;
+  font-size: 14px;
+  border-top: 1px solid var(--border-color);
+  font-weight: 600;
+}
+
+.blood-group-badge {
+  background-color: var(--brand-red);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.priority-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #EEE;
+}
+.dot.active { background-color: var(--brand-red); }
+.dot.active.med { background-color: var(--status-orange); }
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-badge.pending {
+  background-color: var(--status-orange-bg);
+  color: #B45309;
+}
+
+.status-badge.dispatched {
+  background-color: var(--status-blue-bg);
+  color: #1D4ED8;
+}
+
+.status-badge.confirmed,
+.status-badge.approved {
+  background-color: var(--status-green-bg);
+  color: #065f46;
+}
+
+.status-badge.completed {
+  background-color: var(--status-blue-bg);
+  color: #1d4ed8;
+}
+
+.status-badge.rejected,
+.status-badge.cancelled {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* List Items */
+.list-item {
+  background-color: var(--bg-main);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-item:last-child {
+  margin-bottom: 0;
+}
+
+.item-info-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.item-info-subtitle {
+  font-size: 12px;
+  color: #888;
+}
+
+.stock-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.stock-badge.high {
+  background-color: var(--status-green-bg);
+  color: #047857;
+}
+
+.stock-badge.medium {
+  background-color: var(--status-orange-bg);
+  color: #B45309;
+}

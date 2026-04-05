@@ -36,8 +36,8 @@ const addDonationRoute = async (req, res) => {
     await insertBloodStockWithLock(connection, {
       bank_id,
       blood_grp,
-      units,
-      donation_id
+      units_available: units,
+      donation_id,
     });
 
     await connection.commit();

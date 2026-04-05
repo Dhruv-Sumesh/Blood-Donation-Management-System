@@ -11,6 +11,8 @@ const bloodBankRoutes=require("./Routes/bloodBankRoutes.js")
 const hospitalRoutes=require("./Routes/hospitalRoutes.js")
 const profileSetupRoutes=require("./Routes/profileSetupRoutes.js")
 const profileStatusRoute=require("./Routes/profileStatusRoutes.js")
+const userAccountRoutes=require("./Routes/userAccountRoutes.js")
+const adminRoutes=require("./Routes/adminRoutes.js")
 
 app.use(
   cors({
@@ -26,6 +28,8 @@ app.use('/api/donor',donorRoutes)
 app.use('/api/bloodbank',bloodBankRoutes)
 app.use('/api/hospital',hospitalRoutes)
 app.use("/api/profile/status",profileStatusRoute)
+app.use("/api/user",userAccountRoutes)
+app.use("/api/admin",adminRoutes)
 
 app.get("/",(req,res) => {
   res.json(

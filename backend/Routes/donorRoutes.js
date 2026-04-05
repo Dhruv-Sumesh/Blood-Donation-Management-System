@@ -4,9 +4,13 @@ const router = express.Router();
 const authMiddleWare = require("../middleware/authMiddleWare");
 const roleMiddleware = require("../middleware/roleMiddleWare");
 
-const {getDetails, getHistory,getLastDonation} = require("../models/donorModels");
-
-const {donorProfileRoute,historyRoute,lastDonationRoute}=require("../controllers/donorControllers")
+const { donorProfileRoute, historyRoute, lastDonationRoute } = require("../controllers/donorControllers");
+const {
+  listBanks,
+  bookAppointment,
+  listMyAppointments,
+  cancelMyAppointment,
+} = require("../controllers/donorAppointmentControllers");
 
 
 // Base route (optional test)
@@ -25,5 +29,10 @@ router.get('/profile',authMiddleWare,roleMiddleware("DNR"),donorProfileRoute);
 router.get('/history',authMiddleWare,roleMiddleware("DNR"),historyRoute);
 
 router.get('/lastdt',authMiddleWare,roleMiddleware("DNR"),lastDonationRoute);
+
+router.get("/blood-banks", authMiddleWare, roleMiddleware("DNR"), listBanks);
+router.get("/appointments", authMiddleWare, roleMiddleware("DNR"), listMyAppointments);
+router.post("/appointments", authMiddleWare, roleMiddleware("DNR"), bookAppointment);
+router.post("/appointments/:id/cancel", authMiddleWare, roleMiddleware("DNR"), cancelMyAppointment);
 
 module.exports = router;
